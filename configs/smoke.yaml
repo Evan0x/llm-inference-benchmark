@@ -1,0 +1,12 @@
+# Offline, randomly initialized model for pipeline validation only.
+backend: huggingface
+model_id: synthetic-tiny-gpt2
+models: [synthetic-tiny-gpt2, openai-community/gpt2, Qwen/Qwen2.5-0.5B]
+device: cpu
+dtype: float32
+local_files_only: true
+seed: 42
+prompt_ids: [0, 17, 23, 42, 5, 9, 11, 3]
+new_tokens: 4
+warmups: 1
+repetitions: 10

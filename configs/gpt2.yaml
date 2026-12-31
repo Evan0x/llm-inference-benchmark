@@ -1,0 +1,10 @@
+backend: huggingface
+model_id: openai-community/gpt2
+device: auto
+dtype: float32
+local_files_only: false
+seed: 42
+prompt_ids: [15496, 995, 318, 257, 1332, 13]
+new_tokens: 8
+warmups: 2
+repetitions: 10

@@ -1,0 +1,10 @@
+backend: huggingface
+model_id: Qwen/Qwen2.5-0.5B
+device: auto
+dtype: float32
+local_files_only: false
+seed: 42
+prompt_ids: [9707, 11, 1879, 0]
+new_tokens: 8
+warmups: 2
+repetitions: 10

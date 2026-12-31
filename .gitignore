@@ -1,0 +1,12 @@
+__pycache__/
+.DS_Store
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+results/raw/*
+results/processed/*
+figures/*
+!results/raw/.gitkeep
+!results/processed/.gitkeep
+!figures/.gitkeep
